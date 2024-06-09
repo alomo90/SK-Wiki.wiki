@@ -1,6 +1,10 @@
 
 # Probes Losses
 
+## Old Probe Loss vs New Probe Loss
+The old probe loss is a uniform probe loss, the new probe loss is closer to a normal distribution loss.
+![image](https://github.com/alomo90/SK-Wiki/assets/302133/2a5104e9-c958-43e1-8305-be0ba618059c)
+
 ## Calculating Probe Losses
 
 Up until round 76, base probe losses were 1.1% to 2.2%, calculated as 1.1% + random(1.1%).
